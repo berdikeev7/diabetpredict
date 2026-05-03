@@ -22,7 +22,7 @@ class DiabetSchema(BaseModel):
 
 
 @diabet_app.post('/predict', response_model=dict)
-async def predict_bank(data: DiabetSchema):
+async def predict_diabet(data: DiabetSchema):
     diabet_data = data.dict()
 
     data = list(diabet_data.values())
